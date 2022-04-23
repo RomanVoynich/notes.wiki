@@ -1,3 +1,49 @@
+## Удаляем из системы Snap
+Смотрим установленные snap приложения
+
+`snap list`
+
+Удаляем приложения по одному
+
+`sudo snap remove --purge firefox`
+
+`sudo snap remove --purge snap-store`
+
+`sudo snap remove --purge gnome-3-38-2004`
+
+Таким же образом удаляем и все остальные приложения, но **snapd** удаляем последним.
+
+Удаляем snapd службу, через apt
+
+`sudo apt remove --auto-remove snapd`
+
+Блокируем возможность случайной установки snap вместе с каким либо приложением.Создаем файл.
+
+`sudo nano /etc/apt/preferences.d/nosnap.pref`
+
+со следующим содержимым
+
+> #To prevent repository packages from triggering the installation of snap,
+> 
+> #this file forbids snapd from being installed by APT.
+>
+> Package: snapd
+>
+> Pin: release a=*
+>
+> Pin-Priority: -10
+
+Обновляем кэш приложений
+
+`sudo apt update`
+
+Удаляем больше ненужные папки с библиотеками и кэшем.
+
+`rm -rf ~/snap`
+
+`sudo rm -rf /snap /var/snap /var/lib/snapd /var/cache/snapd /usr/lib/snapd`
+
+
 ## Отключаем регистрозависимость при использовании TAB
 создаем файл inputrc
 

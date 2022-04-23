@@ -17,7 +17,7 @@
 
 `sudo apt remove --auto-remove snapd`
 
-Блокируем возможность случайной установки snap вместе с каким либо приложением.Создаем файл.
+Блокируем возможность случайной установки snap вместе с каким либо приложением. Создаем файл.
 
 `sudo nano /etc/apt/preferences.d/nosnap.pref`
 
@@ -43,6 +43,12 @@
 
 `sudo rm -rf /snap /var/snap /var/lib/snapd /var/cache/snapd /usr/lib/snapd`
 
+## Устанавливаем Firefox
+`sudo add-apt-repository ppa:mozillateam/ppa`
+
+`sudo apt update`
+
+`sudo apt install -t 'o=LP-PPA-mozillateam' firefox`
 
 ## Отключаем регистрозависимость при использовании TAB
 создаем файл inputrc

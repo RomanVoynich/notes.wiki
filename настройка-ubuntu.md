@@ -50,6 +50,10 @@
 
 `sudo apt install -t 'o=LP-PPA-mozillateam' firefox`
 
+## Устанавливаем Gnome Tweaks
+
+`sudo apt install gnome-tweaks`
+
 ## Отключаем регистрозависимость при использовании TAB
 создаем файл inputrc
 

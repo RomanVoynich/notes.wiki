@@ -62,3 +62,7 @@
 с содержимым
 
 `set completion-ignore-case on`
+
+## Установка дополнительных кодеков
+
+`sudo apt install ubuntu-restricted-extras`

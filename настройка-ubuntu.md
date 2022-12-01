@@ -66,3 +66,6 @@
 ## Установка дополнительных кодеков
 
 `sudo apt install ubuntu-restricted-extras`
+
+## не проигрывает mkv файлы стандартным плеером (gnome videos, totem)
+`sudo apt remove gstreamer1.0-vaapi`

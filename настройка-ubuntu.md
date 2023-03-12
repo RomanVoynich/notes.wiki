@@ -72,5 +72,7 @@
 
 ## GTK темы для приложений flatpack
 `sudo flatpak override --filesystem=xdg-config/gtk-4.0`
+
 `sudo flatpak override --filesystem=$HOME/.themes`
+
 `sudo flatpak override --env=GTK_THEME=WhiteSur-Light`

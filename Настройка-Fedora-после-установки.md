@@ -7,7 +7,7 @@
 
 # ускоряем загрузку пакетов программ
 `sudo nano /etc/dnf/dnf.conf`
----------------------------------------
+
 [main]
 
 gpgcheck=True
@@ -25,7 +25,6 @@ fastestmirror=true
 deltarpm=true
 
 max_parallel_downloads=10
----------------------------------------
 
 `sudo dnf update --refresh`
 
@@ -38,8 +37,11 @@ GRUB_CMDLINE_LINUX="rhgb quiet mitigations=off"
 `sudo grub2-mkconfig -o /etc/grub2.cfg`
 
 # установка кодеков в Fedora
+
 `sudo dnf groupupdate multimedia sound-and-video`
+
 кодеки для браузера Mozilla Firefox
+
 `sudo dnf install ffmpeg-libs`
 
 

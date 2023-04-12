@@ -6,6 +6,7 @@
 
 `sudo cp ~/Downloads/splash-1920.png /usr/share/plymouth/themes/spinner/background-tile.png`
 
+## Fedora
 `$ plymouth-set-default-theme --list`
 spinner
 charge
@@ -13,4 +14,4 @@ details
 text
 tribar
 
-sudo plymouth-set-default-theme spinner -R
+`sudo plymouth-set-default-theme spinner -R`

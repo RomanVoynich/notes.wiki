@@ -36,13 +36,11 @@ GRUB_CMDLINE_LINUX="rhgb quiet mitigations=off"
 
 `sudo grub2-mkconfig -o /etc/grub2.cfg`
 
-# установка кодеков в Fedora
+# установка кодеков в Fedora ([RPM Fusion](https://rpmfusion.org/Howto/Multimedia))
 
-`sudo dnf groupupdate multimedia sound-and-video`
+`sudo dnf swap ffmpeg-free ffmpeg --allowerasing`
 
-кодеки для браузера Mozilla Firefox
-
-`sudo dnf install ffmpeg-libs`
+`sudo dnf groupupdate multimedia`
 
 
 

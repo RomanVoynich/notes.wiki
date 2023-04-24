@@ -42,6 +42,11 @@ GRUB_CMDLINE_LINUX="rhgb quiet mitigations=off"
 
 `sudo dnf groupupdate multimedia`
 
+# Настройка FlatHub
+
+`flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo`
+
+`$ flatpak remote-modify --enable flathub`
 
 
 

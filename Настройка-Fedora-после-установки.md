@@ -48,6 +48,10 @@ GRUB_CMDLINE_LINUX="rhgb quiet mitigations=off"
 
 `$ flatpak remote-modify --enable flathub`
 
+# удалить поддержку китайского языка
+
+`sudo dnf remove libpinyin`
+
 
 
 

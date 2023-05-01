@@ -10,3 +10,4 @@
 
 `PROMPT='%B%F{yellow}% %n% %F{red}% @%F{green}% %M:%{$reset_color%}%B%F{cyan}% %/% %B%F{white}%  # '`
 
+[моя тема](https://github.com/RomanVoynich/notes/blob/main/my.zsh-theme)

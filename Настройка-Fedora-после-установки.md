@@ -52,6 +52,8 @@ GRUB_CMDLINE_LINUX="rhgb quiet mitigations=off"
 
 `sudo dnf remove libpinyin`
 
+# удалить Apache
 
+`sudo dnf remove httpd`
 
 

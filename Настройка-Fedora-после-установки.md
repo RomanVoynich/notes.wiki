@@ -60,26 +60,26 @@ GRUB_CMDLINE_LINUX="rhgb quiet mitigations=off"
 `gnome-epub-thumbnailer`
 
 # удаляем ненужные пакеты и репозитарии
-sudo dnf remove libreoffice*
-sudo dnf remove gnome-boxes
-sudo dnf remove gnome-calculator-44.0-1.fc38.x86_64 gnome-calendar-44.0-2.fc38.x86_64 gnome-characters-44.0-1.fc38.x86_64 gnome-clocks-44.0-1.fc38.x86_64 gnome-color-manager-3.36.0-9.fc38.x86_64 gnome-connections-44.0-1.fc38.x86_64
-sudo dnf remove gnome-contacts-44.0-1.fc38.x86_64 gnome-maps-44.0-4.fc38.x86_64 gnome-remote-desktop-44.0-1.fc38.x86_64 gnome-tour-44.0-1.fc38.x86_64 gnome-user-docs-44.0-1.fc38.noarch gnome-weather-44.0-1.fc38.noarch 
-sudo dnf remove rhythmbox-3.4.6-7.fc38.x86_64
-sudo dnf remove mediawriter-5.0.6-1.fc38.x86_64
-sudo dnf remove baobab-44.0-1.fc38.x86_64
-sudo dnf remove simple-scan-44.0-1.fc38.x86_64
-sudo dnf remove yelp
-sudo dnf remove cheese
-sudo dnf remove gnome-software
-sudo dnf remove firewalld
-sudo dnf remove httpd
-sudo dnf remove libpinyin
-sudo dnf remove abrt
+* sudo dnf remove libreoffice*
+* sudo dnf remove gnome-boxes
+* sudo dnf remove gnome-calculator-44.0-1.fc38.x86_64 gnome-calendar-44.0-2.fc38.x86_64 gnome-characters-44.0-1.fc38.x86_64 gnome-clocks-44.0-1.fc38.x86_64 gnome-color-manager-3.36.0-9.fc38.x86_64 gnome-connections-44.0-1.fc38.x86_64
+* sudo dnf remove gnome-contacts-44.0-1.fc38.x86_64 gnome-maps-44.0-4.fc38.x86_64 gnome-remote-desktop-44.0-1.fc38.x86_64 gnome-tour-44.0-1.fc38.x86_64 gnome-user-docs-44.0-1.fc38.noarch gnome-weather-44.0-1.fc38.noarch 
+* sudo dnf remove rhythmbox-3.4.6-7.fc38.x86_64
+* sudo dnf remove mediawriter-5.0.6-1.fc38.x86_64
+* sudo dnf remove baobab-44.0-1.fc38.x86_64
+* sudo dnf remove simple-scan-44.0-1.fc38.x86_64
+* sudo dnf remove yelp
+* sudo dnf remove cheese
+* sudo dnf remove gnome-software
+* sudo dnf remove firewalld
+* sudo dnf remove httpd
+* sudo dnf remove libpinyin
+* sudo dnf remove abrt
 
 
-sudo rm /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:phracek:PyCharm.repo
-sudo rm /etc/yum.repos.d/google-chrome.repo
-sudo rm /etc/yum.repos.d/rpmfusion-nonfree-nvidia-driver.repo
-sudo rm /etc/yum.repos.d/rpmfusion-nonfree-steam.repo
-sudo rm /etc/yum.repos.d/fedora-updates-testing-modular.repo
-sudo rm /etc/yum.repos.d/fedora-updates-testing.repo
+* sudo rm /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:phracek:PyCharm.repo
+* sudo rm /etc/yum.repos.d/google-chrome.repo
+* sudo rm /etc/yum.repos.d/rpmfusion-nonfree-nvidia-driver.repo
+* sudo rm /etc/yum.repos.d/rpmfusion-nonfree-steam.repo
+* sudo rm /etc/yum.repos.d/fedora-updates-testing-modular.repo
+* sudo rm /etc/yum.repos.d/fedora-updates-testing.repo

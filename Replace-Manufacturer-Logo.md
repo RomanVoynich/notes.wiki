@@ -15,3 +15,6 @@ text
 tribar
 
 `sudo plymouth-set-default-theme spinner -R`
+
+# Для Fedora 
+sudo dnf install plymouth-plugin-script

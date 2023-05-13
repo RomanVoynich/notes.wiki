@@ -18,3 +18,5 @@ tribar
 
 # Для Fedora 
 sudo dnf install plymouth-plugin-script
+
+тема https://www.gnome-look.org/p/1360336

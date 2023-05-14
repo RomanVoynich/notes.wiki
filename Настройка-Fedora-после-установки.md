@@ -75,6 +75,7 @@ GRUB_CMDLINE_LINUX="rhgb quiet mitigations=off"
 * sudo dnf remove httpd
 * sudo dnf remove libpinyin
 * sudo dnf remove abrt
+* sudo dnf remove cups
 
 
 * sudo rm /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:phracek:PyCharm.repo

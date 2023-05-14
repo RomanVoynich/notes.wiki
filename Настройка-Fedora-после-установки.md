@@ -2,23 +2,11 @@
 `sudo dnf update`
 
 # добавляем RPM Fusion
-`sudo dnf install https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm `
-`sudo dnf install https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm`
+* `sudo dnf install https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm `
+* `sudo dnf install https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm`
 
 # ускоряем загрузку пакетов программ
 `sudo nano /etc/dnf/dnf.conf`
-
-[main]
-
-gpgcheck=True
-
-installonly_limit=3
-
-clean_requirements_on_remove=True
-
-best=False
-
-skip_if_unavailable=True
 
 fastestmirror=true
 

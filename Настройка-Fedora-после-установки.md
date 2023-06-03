@@ -75,4 +75,5 @@ GRUB_CMDLINE_LINUX="rhgb quiet mitigations=off"
 
 # Зарядка батареи до 80%
 sudo nano /sys/class/power_supply/BAT1/charge_control_end_threshold
+
 `80%`

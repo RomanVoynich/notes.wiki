@@ -72,3 +72,7 @@ GRUB_CMDLINE_LINUX="rhgb quiet mitigations=off"
 * sudo rm /etc/yum.repos.d/rpmfusion-nonfree-steam.repo
 * sudo rm /etc/yum.repos.d/fedora-updates-testing-modular.repo
 * sudo rm /etc/yum.repos.d/fedora-updates-testing.repo
+
+Зарядка батареи до 80%
+sudo nano /sys/class/power_supply/BAT1/charge_control_end_threshold
+80%

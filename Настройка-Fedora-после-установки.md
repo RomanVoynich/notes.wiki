@@ -49,6 +49,7 @@ GRUB_CMDLINE_LINUX="rhgb quiet mitigations=off"
 
 # удаляем ненужные пакеты и репозитарии
 * sudo dnf remove libreoffice*
+* sudo dnf remove qemu*
 * sudo dnf remove gnome-boxes
 * sudo dnf remove gnome-calculator-44.0-1.fc38.x86_64 gnome-calendar-44.0-2.fc38.x86_64 gnome-characters-44.0-1.fc38.x86_64 gnome-clocks-44.0-1.fc38.x86_64 gnome-color-manager-3.36.0-9.fc38.x86_64 gnome-connections-44.0-1.fc38.x86_64
 * sudo dnf remove gnome-contacts-44.0-1.fc38.x86_64 gnome-maps-44.0-4.fc38.x86_64 gnome-remote-desktop-44.0-1.fc38.x86_64 gnome-tour-44.0-1.fc38.x86_64 gnome-user-docs-44.0-1.fc38.noarch gnome-weather-44.0-1.fc38.noarch 

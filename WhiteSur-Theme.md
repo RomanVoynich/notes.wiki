@@ -2,7 +2,7 @@
 * .themes/WhiteSur-Dark-Solid/gnome-shell/gnome-shell.css
 * find section **/* Top Bar */**
 
-`#panel {
+#panel {
 
   background-color: #2a2a2a; 
 
@@ -18,8 +18,8 @@
 
   font-weight: 400;
 
-  height: 24px !important;
+**  height: 24px !important;**
 
   box-shadow: 0 5px 16px rgba(0, 0, 0, 0.05);
 
-}`
+}

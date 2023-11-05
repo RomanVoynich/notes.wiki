@@ -20,3 +20,8 @@ tribar
 sudo dnf install plymouth-plugin-script
 
 тема https://www.gnome-look.org/p/1360336
+
+# remove GDM logo
+переименовать /usr/share/pixmaps/fedora-gdm-logo.png на fedora-gdm-logo-old.png
+заменить на [этот файл](https://github.com/RomanVoynich/notes/blob/main/fedora-gdm-logo.png)
+

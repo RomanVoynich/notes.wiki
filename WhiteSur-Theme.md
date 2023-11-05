@@ -18,7 +18,7 @@
 
   font-weight: 400;
 
-**height: 24px !important;**
+**_height: 24px !important;_**
 
   box-shadow: 0 5px 16px rgba(0, 0, 0, 0.05);
 

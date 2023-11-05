@@ -1,6 +1,7 @@
 # Top Bar size 
 * .themes/WhiteSur-Dark-Solid/gnome-shell/gnome-shell.css
 * find section **/* Top Bar */**
+
 `#panel {
   background-color: #2a2a2a;
   font-weight: 500;

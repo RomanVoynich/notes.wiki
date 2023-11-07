@@ -1,4 +1,4 @@
-`/* reading mode */`
+[file](https://github.com/RomanVoynich/notes/blob/main/justify.css)`/* reading mode */`
 `.markdown-preview-view p {`
 	`text-align: justify;`
 	`text-justify: inter-word;	`

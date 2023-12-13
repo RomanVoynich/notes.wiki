@@ -1,10 +1,10 @@
 # hosts
 
-`127.0.0.1 www.sublimetext.com`
+127.0.0.1 www.sublimetext.com
 
-`127.0.0.1 sublimetext.com`
+127.0.0.1 sublimetext.com
 
-`127.0.0.1 sublimehq.com`
+127.0.0.1 sublimehq.com
 
 `127.0.0.1 license.sublimehq.com`
 

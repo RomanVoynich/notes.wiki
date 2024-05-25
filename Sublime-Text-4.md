@@ -1,8 +1,8 @@
 # hosts
 
-0.0.0.1 www.sublimetext.com
+0.0.0.0 www.sublimetext.com
 
-0.0.0.1 sublimetext.com
+0.0.0.0 sublimetext.com
 
 0.0.0.0 sublimehq.com
 

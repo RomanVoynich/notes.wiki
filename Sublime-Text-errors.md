@@ -1,1 +1,0 @@
-https://github.com/DamnWidget/anaconda/issues/527#issuecomment-354997637

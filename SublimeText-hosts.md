@@ -1,5 +1,3 @@
-# hosts
-
 0.0.0.0 www.sublimetext.com
 
 0.0.0.0 sublimetext.com

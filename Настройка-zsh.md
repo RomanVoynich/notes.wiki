@@ -13,3 +13,5 @@
 `PROMPT='%B%F{green}%m %f %b%F{blue}%1. %f %F{red}>%f%F{cyan}>%f%F{yellow}>%f% %F %f'`
 
 [моя тема](https://github.com/RomanVoynich/notes/blob/main/my.zsh-theme)
+
+`touch .hushlogin`

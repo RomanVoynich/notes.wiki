@@ -10,7 +10,7 @@ apt install davfs2
 
 в таком виде https://webdav.cloud.mail.ru:443/Backup/cloud example@mail.ru FKh63KgDL4JgDLWJjdJ2
 
-Если в пароле есть пробелы или символы $^#&, то пароль нужно взять в двойные кавычки "My WEBDAV pa $$ word".
+Если в пароле есть пробелы или символы `$^#&`, то пароль нужно взять в двойные кавычки "My WEBDAV pa $$ word".
 
 chmod 600 $HOME/.davfs2/secrets
 

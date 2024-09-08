@@ -28,4 +28,5 @@ sudo usermod -a -G davfs2 user
 
 davfs2 формирует кэш, который может разрастаться /var/cache/davfs2/
 
+[source](https://internet-lab.ru/cloud_mail_ru_webdaw_linux)
 

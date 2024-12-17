@@ -1,10 +1,16 @@
 `{
 	"ignored_packages":
+
 	[
+
 		"Vintage",
+
 	],
+
 	"index_files": true,
+
 	"font_size": 13,
+
 	"caret_extra_top": 0,
 	"caret_extra_bottom": 0,
 	"caret_extra_width": 1.5,

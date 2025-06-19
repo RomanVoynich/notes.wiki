@@ -15,3 +15,8 @@
 	"indent_to_bracket": true,
 
 	"detect_indentation": false,
+
+
+**path to SublimeText's plugins**
+
+`~/Library/Application Support/Sublime Text/Packages/Anaconda/.python-version `
